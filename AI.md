@@ -1,0 +1,1 @@
+Wiki represents AI parts in this project, Explaining issue and solutions i could provide
